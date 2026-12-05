@@ -91,6 +91,11 @@
    }
   }
  },
+ "paired": {
+  "only_model_wrong": 7,
+  "only_rules_wrong": 5,
+  "mcnemar_p": 0.7744140625
+ },
  "by_trap": {
   "plain": {
    "n": 11,

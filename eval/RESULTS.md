@@ -11,6 +11,8 @@ Model: `qwen2.5:7b-instruct` (digest `845dbda0ea48`), temperature 0. 30 hand-lab
 | Labels withheld by the quote check | 1 | 0 |
 | Accuracy before the quote check | 23/30 | 24/30 |
 
+Same days, paired: only the model is wrong on 7, only the rules on 5 (exact McNemar p = 0.77). At this size neither is shown to be better.
+
 ## Confusion matrix: local model
 
 Rows are the hand label, columns the answer.

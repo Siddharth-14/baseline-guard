@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>baseline-guard: winter peak load when only HE9 counts</title>
+  <meta name="description" content="Which demand response sites get a lower PJM Winter Peak Load when it moves to a single hour, why each low reading happened, and the evidence. Synthetic data.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#/">baseline-guard</a>
+    <nav aria-label="Views">
+      <a href="#/" data-view="site">Site</a>
+      <a href="#/portfolio" data-view="portfolio">Portfolio</a>
+      <a href="#/eval" data-view="eval">Evaluation</a>
+    </nav>
+    <a class="repo" href="https://github.com/Siddharth-14/baseline-guard">Code on GitHub</a>
+  </header>
+
+  <aside class="limits" aria-label="Limits">
+    <p><strong>Synthetic data, not a registration tool, not affiliated with Voltus or PJM.</strong>
+      <span id="limits-score"></span></p>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <p class="sub">Loading readings.</p>
+    <noscript><p>This page needs JavaScript to draw the readings.</p></noscript>
+  </main>
+
+  <footer>
+    <p>The problem was raised in
+      <a href="https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20261007/20261007-item-05-3---winter-peak-load-calculation---presentation---voltus.pdf">a Voltus presentation to PJM’s Market Implementation Committee, 7 October 2026</a>,
+      which says there is a high probability that demand response sites “will already be dispatched during the hour WPL is measured”.</p>
+    <p>All sites, loads, dispatches and notes here are invented. Hours are Eastern, hour-ending.
+      <a href="https://github.com/Siddharth-14/baseline-guard">github.com/Siddharth-14/baseline-guard</a></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

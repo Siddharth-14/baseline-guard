@@ -4,8 +4,7 @@
 """
 import json
 
-from agent.pipeline import (LABELS, ROOT, gather, load_data, low_days, memo, render, typical,
-                            verify)
+from agent.pipeline import LABELS, ROOT, gather, load_data, low_days, memo, typical, verify
 from core.wpl import he9, wpl_earlier, wpl_new
 
 OUT = ROOT / "web" / "data"
@@ -61,7 +60,7 @@ def build():
                     causes[result["label"]] += 1
                     findings[d] = {"he9": day["he9"], "result": result}
                     day.update(facts=case["facts"], notes=case["notes"], result=result,
-                               hand=labels.get((sid, d), {}).get("label"))
+                               hand=labels.get((sid, d)))
                 shown.append(day)
             summary = {"earlier": earlier, "new": new, "change": change(earlier, new)}
             detail["winters"][winter] = {**summary, "days": shown}
@@ -80,9 +79,11 @@ def build():
     case = gather(data, *key)
     scored = next(c for c in evaluation["cases"] if (c["site_id"], c["date"]) == key)
     assert scored["model"]["label"] != scored["truth"], "eval/failure.json must name a real miss"
-    evaluation["failure"] = {**failure, "site": case["site"], "input": render(case),
+    assert failure["missed_record"] in case["sources"]
+    evaluation["failure"] = {**failure, "site": case["site"], "facts": case["facts"],
+                             "entries": case["entries"], "notes": case["notes"],
                              "truth": scored["truth"], "rules": scored["rules"],
-                             "result": trim_quotes(case, scored["model"])}
+                             "why_label": scored["why"], "result": trim_quotes(case, scored["model"])}
     evaluation["system_prompt"] = outputs["system_prompt"]
 
     OUT.mkdir(parents=True, exist_ok=True)

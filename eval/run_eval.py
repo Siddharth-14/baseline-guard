@@ -3,7 +3,7 @@
     python -m eval.run_eval     # needs no model; writes eval/results.json and eval/RESULTS.md
 """
 import json
-from math import sqrt
+from math import comb, sqrt
 
 from agent.pipeline import LABELS, ROOT, gather, load_data, verify
 from eval import baseline
@@ -15,6 +15,12 @@ def wilson(k, n, z=1.96):
     mid = (p + z * z / (2 * n)) / d
     half = z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
     return [max(0.0, mid - half), min(1.0, mid + half)]
+
+
+def mcnemar(a, b):
+    """Exact two-sided p for two classifiers scored on the same cases (a, b: days only one missed)."""
+    n = a + b
+    return min(1.0, 2 * sum(comb(n, i) for i in range(min(a, b) + 1)) / 2 ** n) if n else 1.0
 
 
 def score(truth, results):
@@ -60,8 +66,12 @@ def run(outputs_path=ROOT / "agent" / "outputs.json"):
         row["rules"] += rules[key]["label"] == label
     cases = [{"site_id": k[0], "date": k[1], "trap": traps[k], "truth": truth[k], "why": why[k],
               "model": model[k], "rules": rules[k]["label"]} for k in sorted(truth)]
+    only_model = sum(model[k]["label"] != t and rules[k]["label"] == t for k, t in truth.items())
+    only_rules = sum(rules[k]["label"] != t and model[k]["label"] == t for k, t in truth.items())
     return {"model_name": outputs["model"], "model_digest": outputs["digest"],
             "model": score(truth, model), "rules": score(truth, rules),
+            "paired": {"only_model_wrong": only_model, "only_rules_wrong": only_rules,
+                       "mcnemar_p": mcnemar(only_model, only_rules)},
             "by_trap": by_trap, "cases": cases}
 
 
@@ -89,6 +99,10 @@ def markdown(r):
         f"| Accuracy before the quote check | {m['correct_before_quote_check']}/{m['n']} | "
         f"{k['correct_before_quote_check']}/{k['n']} |",
     ]
+    p = r["paired"]
+    lines += ["", f"Same days, paired: only the model is wrong on {p['only_model_wrong']}, only the rules "
+                  f"on {p['only_rules_wrong']} (exact McNemar p = {p['mcnemar_p']:.2f}). At this size "
+                  "neither is shown to be better."]
     for title, s in (("Local model", m), ("Keyword rules", k)):
         lines += ["", f"## Confusion matrix: {title.lower()}", "",
                   "Rows are the hand label, columns the answer.", "",
