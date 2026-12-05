@@ -1,0 +1,227 @@
+[
+ {
+  "id": "D001",
+  "site_id": "S05",
+  "date": "2025-01-07",
+  "type": "load management",
+  "start": "06:00",
+  "end": "10:00",
+  "logged_at": "2025-01-07 05:52"
+ },
+ {
+  "id": "D002",
+  "site_id": "S07",
+  "date": "2025-01-23",
+  "type": "economic",
+  "start": "13:00",
+  "end": "16:00",
+  "logged_at": "2025-01-23 08:10"
+ },
+ {
+  "id": "D003",
+  "site_id": "S10",
+  "date": "2025-02-18",
+  "type": "economic",
+  "start": "07:00",
+  "end": "10:00",
+  "logged_at": "2025-02-18 06:30"
+ },
+ {
+  "id": "D004",
+  "site_id": "S01",
+  "date": "2026-01-27",
+  "type": "load management",
+  "start": "06:00",
+  "end": "11:00",
+  "logged_at": "2026-01-27 05:41"
+ },
+ {
+  "id": "D005",
+  "site_id": "S02",
+  "date": "2026-01-27",
+  "type": "load management",
+  "start": "07:00",
+  "end": "12:00",
+  "logged_at": "2026-01-27 06:15"
+ },
+ {
+  "id": "D006",
+  "site_id": "S03",
+  "date": "2026-01-27",
+  "type": "economic",
+  "start": "06:00",
+  "end": "10:00",
+  "logged_at": "2026-01-27 05:30"
+ },
+ {
+  "id": "D007",
+  "site_id": "S05",
+  "date": "2026-01-27",
+  "type": "load management",
+  "start": "07:00",
+  "end": "11:00",
+  "logged_at": "2026-02-12 09:30"
+ },
+ {
+  "id": "D008",
+  "site_id": "S07",
+  "date": "2026-01-27",
+  "type": "load management",
+  "start": "06:00",
+  "end": "11:00",
+  "logged_at": "2026-01-27 05:55"
+ },
+ {
+  "id": "D009",
+  "site_id": "S09",
+  "date": "2026-01-27",
+  "type": "load management",
+  "start": "06:00",
+  "end": "11:00",
+  "logged_at": "2026-01-27 05:46"
+ },
+ {
+  "id": "D010",
+  "site_id": "S10",
+  "date": "2026-01-27",
+  "type": "economic",
+  "start": "06:00",
+  "end": "12:00",
+  "logged_at": "2026-01-27 05:20"
+ },
+ {
+  "id": "D011",
+  "site_id": "S01",
+  "date": "2026-01-28",
+  "type": "load management",
+  "start": "06:00",
+  "end": "11:00",
+  "logged_at": "2026-02-03 14:20"
+ },
+ {
+  "id": "D012",
+  "site_id": "S02",
+  "date": "2026-01-28",
+  "type": "load management",
+  "start": "06:00",
+  "end": "10:00",
+  "logged_at": "2026-01-28 05:48"
+ },
+ {
+  "id": "D013",
+  "site_id": "S03",
+  "date": "2026-01-28",
+  "type": "economic",
+  "start": "05:00",
+  "end": "08:00",
+  "logged_at": "2026-01-28 04:40"
+ },
+ {
+  "id": "D014",
+  "site_id": "S06",
+  "date": "2026-01-28",
+  "type": "economic",
+  "start": "07:00",
+  "end": "10:00",
+  "logged_at": "2026-01-28 06:40"
+ },
+ {
+  "id": "D015",
+  "site_id": "S09",
+  "date": "2026-01-28",
+  "type": "load management",
+  "start": "05:00",
+  "end": "08:00",
+  "logged_at": "2026-01-28 04:30"
+ },
+ {
+  "id": "D016",
+  "site_id": "S01",
+  "date": "2026-01-29",
+  "type": "load management",
+  "start": "05:00",
+  "end": "08:00",
+  "logged_at": "2026-01-29 04:32"
+ },
+ {
+  "id": "D017",
+  "site_id": "S04",
+  "date": "2026-01-29",
+  "type": "load management",
+  "start": "07:00",
+  "end": "11:00",
+  "logged_at": "2026-01-29 06:20"
+ },
+ {
+  "id": "D018",
+  "site_id": "S09",
+  "date": "2026-01-29",
+  "type": "load management",
+  "start": "14:00",
+  "end": "18:00",
+  "logged_at": "2026-01-29 13:05"
+ },
+ {
+  "id": "D019",
+  "site_id": "S11",
+  "date": "2026-01-29",
+  "type": "economic",
+  "start": "07:00",
+  "end": "10:00",
+  "logged_at": "2026-01-29 12:15"
+ },
+ {
+  "id": "D020",
+  "site_id": "S01",
+  "date": "2026-01-30",
+  "type": "load management",
+  "start": "11:00",
+  "end": "16:00",
+  "logged_at": "2026-01-30 05:50"
+ },
+ {
+  "id": "D021",
+  "site_id": "S05",
+  "date": "2026-01-30",
+  "type": "economic",
+  "start": "07:00",
+  "end": "11:00",
+  "logged_at": "2026-01-30 06:45"
+ },
+ {
+  "id": "D022",
+  "site_id": "S08",
+  "date": "2026-01-30",
+  "type": "load management",
+  "start": "06:00",
+  "end": "11:00",
+  "logged_at": "2026-01-30 06:10"
+ },
+ {
+  "id": "D023",
+  "site_id": "S10",
+  "date": "2026-01-30",
+  "type": "economic",
+  "start": "07:00",
+  "end": "10:00",
+  "logged_at": "2026-01-30 05:10"
+ },
+ {
+  "id": "D024",
+  "site_id": "S02",
+  "date": "2026-02-09",
+  "type": "economic",
+  "start": "06:00",
+  "end": "10:00",
+  "logged_at": "2026-02-09 05:35"
+ },
+ {
+  "id": "D025",
+  "site_id": "S12",
+  "date": "2026-02-09",
+  "type": "load management",
+  "start": "07:00",
+  "end": "11:00",
+  "logged_at": "2026-02-16 10:00"
+ }
+]

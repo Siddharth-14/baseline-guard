@@ -1,0 +1,62 @@
+[
+ {
+  "id": "S01",
+  "name": "Ostrebeck Foundry",
+  "kind": "iron foundry"
+ },
+ {
+  "id": "S02",
+  "name": "Quillhaven Paperboard",
+  "kind": "paperboard mill"
+ },
+ {
+  "id": "S03",
+  "name": "Vellmar Cold Storage",
+  "kind": "refrigerated warehouse"
+ },
+ {
+  "id": "S04",
+  "name": "Brindlemoor Dairy",
+  "kind": "dairy processor"
+ },
+ {
+  "id": "S05",
+  "name": "Corvane Plastics",
+  "kind": "injection molding plant"
+ },
+ {
+  "id": "S06",
+  "name": "Halcyrn Data Annex",
+  "kind": "data center"
+ },
+ {
+  "id": "S07",
+  "name": "Peverel Glassworks",
+  "kind": "glass container plant"
+ },
+ {
+  "id": "S08",
+  "name": "Mossgate Lumber",
+  "kind": "sawmill"
+ },
+ {
+  "id": "S09",
+  "name": "Skerrow Steel Service",
+  "kind": "steel service center"
+ },
+ {
+  "id": "S10",
+  "name": "Wyndlow Cement",
+  "kind": "cement grinding plant"
+ },
+ {
+  "id": "S11",
+  "name": "Falkmere Packaging",
+  "kind": "corrugated box plant"
+ },
+ {
+  "id": "S12",
+  "name": "Tamsin Ridge Aggregates",
+  "kind": "stone quarry"
+ }
+]

@@ -1,0 +1,429 @@
+[
+ {
+  "id": "N001",
+  "site_id": "S08",
+  "written_at": "2024-12-12 07:15",
+  "author": "yard boss",
+  "text": "Late start today, debarker crew is in safety training until 9."
+ },
+ {
+  "id": "N002",
+  "site_id": "S05",
+  "written_at": "2025-01-07 06:04",
+  "author": "supervisor",
+  "text": "PJM load management event. Shed presses 3 through 14 until 10."
+ },
+ {
+  "id": "N003",
+  "site_id": "S01",
+  "written_at": "2025-01-07 10:00",
+  "author": "maintenance",
+  "text": "Greased the slag pot crane, no issues."
+ },
+ {
+  "id": "N004",
+  "site_id": "S03",
+  "written_at": "2025-01-07 13:00",
+  "author": "maintenance",
+  "text": "Replaced the seal on dock door 4."
+ },
+ {
+  "id": "N005",
+  "site_id": "S08",
+  "written_at": "2025-01-23 07:00",
+  "author": "yard boss",
+  "text": "PJM test message on the yard phone, no action needed."
+ },
+ {
+  "id": "N006",
+  "site_id": "S07",
+  "written_at": "2025-01-23 08:12",
+  "author": "energy analyst",
+  "text": "Cleared in the economic market this morning, pulling finishing load now."
+ },
+ {
+  "id": "N007",
+  "site_id": "S12",
+  "written_at": "2025-01-23 12:00",
+  "author": "foreman",
+  "text": "Blasting scheduled for next week."
+ },
+ {
+  "id": "N008",
+  "site_id": "S07",
+  "written_at": "2025-01-24 09:00",
+  "author": "energy analyst",
+  "text": "FYI the market portal export is in UTC. The 13:00 start on yesterday's log line is 8am plant time."
+ },
+ {
+  "id": "N009",
+  "site_id": "S10",
+  "written_at": "2025-02-18 07:00",
+  "author": "control",
+  "text": "Economic event cleared, mill 2 off from 7 to 10."
+ },
+ {
+  "id": "N010",
+  "site_id": "S07",
+  "written_at": "2025-02-18 14:00",
+  "author": "safety",
+  "text": "Quarterly fire pump test done."
+ },
+ {
+  "id": "N011",
+  "site_id": "S02",
+  "written_at": "2026-01-13 10:05",
+  "author": "planner",
+  "text": "PM2 felt change is booked for Tue Jan 27, 04:00 start, about 20 hours."
+ },
+ {
+  "id": "N012",
+  "site_id": "S06",
+  "written_at": "2026-01-22 09:00",
+  "author": "facilities",
+  "text": "UPS-B annual maintenance is set for Thu the 29th. Hall B runs on generators 07:00 to 12:00."
+ },
+ {
+  "id": "N013",
+  "site_id": "S11",
+  "written_at": "2026-01-26 15:00",
+  "author": "office",
+  "text": "Full physical inventory tomorrow morning. Corrugator stays off until the count is done."
+ },
+ {
+  "id": "N014",
+  "site_id": "S01",
+  "written_at": "2026-01-27 05:44",
+  "author": "shift lead",
+  "text": "PJM load management call for our zone, 6 to 11. Holding both induction furnaces and sending the melt crew to the pattern shop."
+ },
+ {
+  "id": "N015",
+  "site_id": "S10",
+  "written_at": "2026-01-27 05:55",
+  "author": "control",
+  "text": "Economic dispatch 6 to noon. Both mills off, silos cover shipments."
+ },
+ {
+  "id": "N016",
+  "site_id": "S09",
+  "written_at": "2026-01-27 06:01",
+  "author": "supervisor",
+  "text": "Load management event from PJM. Slitter and both cranes off, office heat only until 11."
+ },
+ {
+  "id": "N017",
+  "site_id": "S03",
+  "written_at": "2026-01-27 06:02",
+  "author": "night lead",
+  "text": "Market dispatch started at 6. Compressors off until 10, rooms were pre-cooled overnight."
+ },
+ {
+  "id": "N018",
+  "site_id": "S07",
+  "written_at": "2026-01-27 06:08",
+  "author": "hot end lead",
+  "text": "PJM call. Furnace stays at hold temperature, cold end finishing and spare compressors off until 11."
+ },
+ {
+  "id": "N019",
+  "site_id": "S02",
+  "written_at": "2026-01-27 06:25",
+  "author": "control room",
+  "text": "PJM notice came in at 06:15. PM2 has been down since 4 for the felt change, nothing more we can usefully shed on PM1."
+ },
+ {
+  "id": "N020",
+  "site_id": "S04",
+  "written_at": "2026-01-27 09:00",
+  "author": "plant manager",
+  "text": "Cold snap, boiler running hard. Production normal."
+ },
+ {
+  "id": "N021",
+  "site_id": "S01",
+  "written_at": "2026-01-28 05:58",
+  "author": "shift lead",
+  "text": "Second PJM call in two days, same window as yesterday. Furnaces go to hold at 6."
+ },
+ {
+  "id": "N022",
+  "site_id": "S02",
+  "written_at": "2026-01-28 06:05",
+  "author": "control room",
+  "text": "PJM load management event 6 to 10. Both refiners and the PM1 stock prep are off."
+ },
+ {
+  "id": "N023",
+  "site_id": "S10",
+  "written_at": "2026-01-28 06:30",
+  "author": "plant manager",
+  "text": "Real-time prices were brutal so we idled mill 2 on our own. Did not offer it into the market."
+ },
+ {
+  "id": "N024",
+  "site_id": "S06",
+  "written_at": "2026-01-28 06:55",
+  "author": "NOC",
+  "text": "Economic dispatch accepted. Moving halls A and B to on-site generation 7 to 10."
+ },
+ {
+  "id": "N025",
+  "site_id": "S12",
+  "written_at": "2026-01-28 07:30",
+  "author": "foreman",
+  "text": "Crusher feed is frozen solid. Thawing the hopper before we can start."
+ },
+ {
+  "id": "N026",
+  "site_id": "S04",
+  "written_at": "2026-01-28 07:40",
+  "author": "QA",
+  "text": "Pasteurizer 1 failed its holding tube check. Line is stopped until the part arrives."
+ },
+ {
+  "id": "N027",
+  "site_id": "S03",
+  "written_at": "2026-01-28 08:10",
+  "author": "night lead",
+  "text": "Event ended at 8. Bringing compressors back one at a time to avoid a demand spike, full load maybe around 10."
+ },
+ {
+  "id": "N028",
+  "site_id": "S09",
+  "written_at": "2026-01-28 08:30",
+  "author": "supervisor",
+  "text": "PJM released us at 8. Crew had gone to breakfast, slitter will not be threaded until almost 9:30."
+ },
+ {
+  "id": "N029",
+  "site_id": "S05",
+  "written_at": "2026-01-28 10:15",
+  "author": "shipping",
+  "text": "Resin delivery arrived on time."
+ },
+ {
+  "id": "N030",
+  "site_id": "S08",
+  "written_at": "2026-01-28 16:30",
+  "author": "owner",
+  "text": "Ice storm forecast. Mill is closed Thursday and Friday, kilns on pilot only."
+ },
+ {
+  "id": "N031",
+  "site_id": "S02",
+  "written_at": "2026-01-29 05:30",
+  "author": "control room",
+  "text": "PJM cold weather advisory posted. No call for the mill so far."
+ },
+ {
+  "id": "N032",
+  "site_id": "S06",
+  "written_at": "2026-01-29 07:02",
+  "author": "NOC",
+  "text": "Hall B on generator for the UPS work, as scheduled."
+ },
+ {
+  "id": "N033",
+  "site_id": "S04",
+  "written_at": "2026-01-29 07:05",
+  "author": "plant manager",
+  "text": "PJM emergency load call, 7 to 11. Fillers and CIP paused, raw silos on chill only."
+ },
+ {
+  "id": "N034",
+  "site_id": "S09",
+  "written_at": "2026-01-29 07:10",
+  "author": "supervisor",
+  "text": "Annual crane inspection this morning. Coil handling stopped until the inspector signs off."
+ },
+ {
+  "id": "N035",
+  "site_id": "S01",
+  "written_at": "2026-01-29 08:05",
+  "author": "shift lead",
+  "text": "Released at 8. Furnaces went cold during the three hours on hold, first tap will not be before 9:30."
+ },
+ {
+  "id": "N036",
+  "site_id": "S11",
+  "written_at": "2026-01-29 12:20",
+  "author": "office",
+  "text": "Not sure we actually got dispatched this morning. Lights flickered, the line stopped, and I never saw a confirmation from the market."
+ },
+ {
+  "id": "N037",
+  "site_id": "S09",
+  "written_at": "2026-01-29 13:40",
+  "author": "supervisor",
+  "text": "PJM afternoon event, 2 to 6. Shutting the slitter."
+ },
+ {
+  "id": "N038",
+  "site_id": "S10",
+  "written_at": "2026-01-29 17:00",
+  "author": "maintenance",
+  "text": "Mill 1 liners cracked. Down for replacement through Friday."
+ },
+ {
+  "id": "N039",
+  "site_id": "S01",
+  "written_at": "2026-01-30 06:02",
+  "author": "shift lead",
+  "text": "Another PJM call this morning, furnaces down from 6."
+ },
+ {
+  "id": "N040",
+  "site_id": "S08",
+  "written_at": "2026-01-30 06:20",
+  "author": "owner",
+  "text": "Got the PJM text at 6. Nobody on site anyway, we are still iced in."
+ },
+ {
+  "id": "N041",
+  "site_id": "S10",
+  "written_at": "2026-01-30 06:40",
+  "author": "control",
+  "text": "Withdrew this morning's economic offer, nothing to give with mill 1 already down."
+ },
+ {
+  "id": "N042",
+  "site_id": "S05",
+  "written_at": "2026-01-30 07:03",
+  "author": "supervisor",
+  "text": "Economic DR dispatch. Holding barrel heaters on 8 of 14 presses until 11."
+ },
+ {
+  "id": "N043",
+  "site_id": "S06",
+  "written_at": "2026-01-30 08:00",
+  "author": "facilities",
+  "text": "Monthly generator exercise moved to next week."
+ },
+ {
+  "id": "N044",
+  "site_id": "S01",
+  "written_at": "2026-01-30 09:15",
+  "author": "energy coordinator",
+  "text": "Heads up: I typed today's times straight off the aggregator portal and the portal runs on UTC. The real window is 6 to 11 our time."
+ },
+ {
+  "id": "N045",
+  "site_id": "S09",
+  "written_at": "2026-01-30 09:30",
+  "author": "shipping",
+  "text": "Coil truck running late, no effect on the line."
+ },
+ {
+  "id": "N046",
+  "site_id": "S03",
+  "written_at": "2026-01-30 11:30",
+  "author": "maintenance",
+  "text": "Swapped the forklift charger in bay 3."
+ },
+ {
+  "id": "N047",
+  "site_id": "S12",
+  "written_at": "2026-01-30 15:00",
+  "author": "office",
+  "text": "Signed for the fuel delivery."
+ },
+ {
+  "id": "N048",
+  "site_id": "S01",
+  "written_at": "2026-02-03 14:22",
+  "author": "ops coordinator",
+  "text": "Backfilled the Jan 28 curtailment in the dispatch log. I missed entering it that week."
+ },
+ {
+  "id": "N049",
+  "site_id": "S02",
+  "written_at": "2026-02-08 16:40",
+  "author": "energy desk",
+  "text": "Offered 30 MW into the PJM economic market for tomorrow morning."
+ },
+ {
+  "id": "N050",
+  "site_id": "S04",
+  "written_at": "2026-02-08 18:00",
+  "author": "plant manager",
+  "text": "PJM sent a winter storm advisory for tomorrow. No call for us."
+ },
+ {
+  "id": "N051",
+  "site_id": "S02",
+  "written_at": "2026-02-09 06:00",
+  "author": "control room",
+  "text": "Economic offer cleared, 6 to 10. Refiners down."
+ },
+ {
+  "id": "N052",
+  "site_id": "S10",
+  "written_at": "2026-02-09 06:15",
+  "author": "energy desk",
+  "text": "Sitting out the market today, both mills running."
+ },
+ {
+  "id": "N053",
+  "site_id": "S07",
+  "written_at": "2026-02-09 06:20",
+  "author": "maintenance",
+  "text": "Main drive bearing on forming line B seized overnight. Line B is out until the spare is fitted."
+ },
+ {
+  "id": "N054",
+  "site_id": "S05",
+  "written_at": "2026-02-09 06:50",
+  "author": "supervisor",
+  "text": "Double mold change on the two big presses this morning, customer pulled that order forward."
+ },
+ {
+  "id": "N055",
+  "site_id": "S12",
+  "written_at": "2026-02-09 07:04",
+  "author": "foreman",
+  "text": "PJM load call. Shutting the primary crusher and screens until 11."
+ },
+ {
+  "id": "N056",
+  "site_id": "S03",
+  "written_at": "2026-02-09 07:50",
+  "author": "refrigeration tech",
+  "text": "Ammonia compressor 2 tripped on high discharge temp around 7. Running on one machine and shedding defrost."
+ },
+ {
+  "id": "N057",
+  "site_id": "S04",
+  "written_at": "2026-02-09 08:20",
+  "author": "receiving",
+  "text": "Milk tankers stuck behind the plows, no raw milk before 10. Separator is idle."
+ },
+ {
+  "id": "N058",
+  "site_id": "S11",
+  "written_at": "2026-02-09 11:00",
+  "author": "office",
+  "text": "Office heater fixed."
+ },
+ {
+  "id": "N059",
+  "site_id": "S06",
+  "written_at": "2026-02-09 14:00",
+  "author": "NOC",
+  "text": "BMS trend log has a gap this morning, ticket opened with the vendor."
+ },
+ {
+  "id": "N060",
+  "site_id": "S05",
+  "written_at": "2026-02-12 09:31",
+  "author": "admin",
+  "text": "Added a Jan 27 load management event to the log from memory while closing the month. Could not find the call email, so the times are my best guess."
+ },
+ {
+  "id": "N061",
+  "site_id": "S12",
+  "written_at": "2026-02-16 10:02",
+  "author": "office",
+  "text": "Entered the Feb 9 PJM event today, the aggregator statement just arrived."
+ }
+]

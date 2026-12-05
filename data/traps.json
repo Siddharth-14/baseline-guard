@@ -1,0 +1,202 @@
+[
+ {
+  "site_id": "S01",
+  "date": "2026-01-27",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S01",
+  "date": "2026-01-28",
+  "trap": "late_log"
+ },
+ {
+  "site_id": "S01",
+  "date": "2026-01-29",
+  "trap": "ramp_back"
+ },
+ {
+  "site_id": "S01",
+  "date": "2026-01-30",
+  "trap": "timezone"
+ },
+ {
+  "site_id": "S02",
+  "date": "2026-01-27",
+  "trap": "shutdown_during_dispatch"
+ },
+ {
+  "site_id": "S02",
+  "date": "2026-01-28",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S02",
+  "date": "2026-02-09",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S03",
+  "date": "2026-01-27",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S03",
+  "date": "2026-01-28",
+  "trap": "ramp_back"
+ },
+ {
+  "site_id": "S03",
+  "date": "2026-01-30",
+  "trap": "no_explanation"
+ },
+ {
+  "site_id": "S03",
+  "date": "2026-02-09",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S04",
+  "date": "2026-01-28",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S04",
+  "date": "2026-01-29",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S04",
+  "date": "2026-02-09",
+  "trap": "advisory_only"
+ },
+ {
+  "site_id": "S05",
+  "date": "2025-01-07",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S05",
+  "date": "2026-01-27",
+  "trap": "late_log"
+ },
+ {
+  "site_id": "S05",
+  "date": "2026-01-30",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S05",
+  "date": "2026-02-09",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S06",
+  "date": "2026-01-28",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S06",
+  "date": "2026-01-29",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S06",
+  "date": "2026-02-09",
+  "trap": "no_explanation"
+ },
+ {
+  "site_id": "S07",
+  "date": "2025-01-23",
+  "trap": "timezone"
+ },
+ {
+  "site_id": "S07",
+  "date": "2026-01-27",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S07",
+  "date": "2026-02-09",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S08",
+  "date": "2024-12-12",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S08",
+  "date": "2026-01-29",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S08",
+  "date": "2026-01-30",
+  "trap": "shutdown_during_dispatch"
+ },
+ {
+  "site_id": "S08",
+  "date": "2026-02-09",
+  "trap": "no_explanation"
+ },
+ {
+  "site_id": "S09",
+  "date": "2026-01-27",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S09",
+  "date": "2026-01-28",
+  "trap": "ramp_back"
+ },
+ {
+  "site_id": "S09",
+  "date": "2026-01-29",
+  "trap": "dispatch_other_hours"
+ },
+ {
+  "site_id": "S10",
+  "date": "2025-02-18",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S10",
+  "date": "2026-01-27",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S10",
+  "date": "2026-01-28",
+  "trap": "voluntary_price"
+ },
+ {
+  "site_id": "S10",
+  "date": "2026-01-30",
+  "trap": "shutdown_during_dispatch"
+ },
+ {
+  "site_id": "S11",
+  "date": "2026-01-27",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S11",
+  "date": "2026-01-29",
+  "trap": "conflicting_record"
+ },
+ {
+  "site_id": "S12",
+  "date": "2026-01-28",
+  "trap": "plain"
+ },
+ {
+  "site_id": "S12",
+  "date": "2026-01-30",
+  "trap": "no_explanation"
+ },
+ {
+  "site_id": "S12",
+  "date": "2026-02-09",
+  "trap": "late_log"
+ }
+]
