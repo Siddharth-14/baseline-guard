@@ -156,9 +156,9 @@ SCHEMA = {
 }
 
 
-def _post(path, body, timeout=300):
+def ollama(path, body=None, timeout=300):
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))  # local only, no proxy
-    request = urllib.request.Request(OLLAMA + path, json.dumps(body).encode(),
+    request = urllib.request.Request(OLLAMA + path, body and json.dumps(body).encode(),
                                      {"Content-Type": "application/json"})
     with opener.open(request, timeout=timeout) as response:
         return json.load(response)
@@ -166,7 +166,7 @@ def _post(path, body, timeout=300):
 
 def classify(case, model=MODEL):
     """Raw model answer as text. Parsing and checking happen in verify()."""
-    reply = _post("/api/chat", {
+    reply = ollama("/api/chat", {
         "model": model, "stream": False, "format": SCHEMA, "options": OPTIONS,
         "messages": [{"role": "system", "content": SYSTEM},
                      {"role": "user", "content": render(case)}],
