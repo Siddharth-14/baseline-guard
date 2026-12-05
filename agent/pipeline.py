@@ -250,7 +250,7 @@ def memo(site_name, winters, findings):
     if not findings:
         lines.append("None.")
     open_days = []
-    for day, item in sorted(findings.items(), reverse=True):
+    for day, item in sorted(findings.items()):
         result = item["result"]
         lines.append(f"{nice(day)}: {item['he9']:.2f} MW, {PHRASES[result['label']]}.")
         if result["label"] == "unclear":

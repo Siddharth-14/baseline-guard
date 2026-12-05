@@ -30,7 +30,8 @@ def score(truth, results):
         "n": n, "correct": right, "accuracy": right / n, "accuracy_95": wilson(right, n),
         "correct_before_quote_check": raw_right,
         "false_pjm": false_pjm, "not_pjm": len(not_pjm), "false_pjm_rate": false_pjm / len(not_pjm),
-        "said_pjm": said_pjm,
+        "said_pjm": said_pjm, "pjm_days": n - len(not_pjm),
+        "pjm_found": sum(results[k]["label"] == t == "pjm_dispatch" for k, t in truth.items()),
         "quotes": len(quotes), "unsupported_quotes": sum(q["source"] is None for q in quotes),
         "labels_withheld": sum(bool(results[k]["problems"]) for k in truth),
         "confusion": {t: {p: sum(truth[k] == t and results[k]["label"] == p for k in truth)
@@ -81,6 +82,7 @@ def markdown(r):
         "| Metric | Local model + quote check | Keyword rules |", "|---|---|---|",
         f"| Accuracy | {acc(m)} | {acc(k)} |",
         f"| False `pjm_dispatch` rate (days that were not) | {pjm(m)} | {pjm(k)} |",
+        f"| PJM dispatch days found | {m['pjm_found']}/{m['pjm_days']} | {k['pjm_found']}/{k['pjm_days']} |",
         f"| Unsupported citations | {m['unsupported_quotes']} of {m['quotes']} quotes | "
         f"{k['unsupported_quotes']} of {k['quotes']} quotes |",
         f"| Labels withheld by the quote check | {m['labels_withheld']} | {k['labels_withheld']} |",

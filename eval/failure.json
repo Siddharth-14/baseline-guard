@@ -1,0 +1,7 @@
+{
+ "site_id": "S01",
+ "date": "2026-01-30",
+ "headline": "Real quotes, wrong cause",
+ "what": "The log shows 11:00-16:00, but a note that morning says those times are UTC and the real window was 6 to 11. The model never used that note. It quoted the previous day's restart note and called the day site_driven. Both quotes are word for word in the records, so the quote check passed.",
+ "lesson": "The quote check proves a quote exists. It does not prove the quote supports the label, or that it is about that day. The keyword rules got this day right."
+}
