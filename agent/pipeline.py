@@ -141,7 +141,7 @@ How to judge:
 - A dispatch that did not affect HE9 does not explain HE9.
 
 Do not calculate anything. Use the FACTS as given.
-Evidence: copy up to three short passages word for word from DISPATCH LOG or OPERATOR NOTES. Never quote FACTS and never rephrase inside a quote. Every label except unclear needs at least one quote.
+Evidence: copy up to three short passages word for word from DISPATCH LOG or OPERATOR NOTES. Never quote FACTS and never rephrase inside a quote. List only real passages, never placeholders such as "n/a". Every label except unclear needs at least one quote.
 
 Answer in JSON: quotes, then a reason of at most 30 words, then label."""
 
