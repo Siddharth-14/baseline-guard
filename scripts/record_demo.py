@@ -27,7 +27,7 @@ DAY = 'button.panel[data-day="2026-01-27"]'
 EVAL_TAB = "nav a[data-view=eval]"
 
 CAPTION = """<body style="margin:0;height:1080px;display:flex;align-items:flex-end;justify-content:center">
-<div style="margin-bottom:64px;padding:20px 44px;max-width:1600px;border-radius:14px;color:#fff;
+<div style="margin-bottom:64px;padding:20px 44px;max-width:1800px;border-radius:14px;color:#fff;
 background:rgba(8,16,22,.9);font:700 60px/1.25 'Avenir Next',Arial,sans-serif;text-align:center">TEXT</div>"""
 END_CARD = """<body style="margin:0;height:1080px;padding-bottom:180px;box-sizing:border-box;display:flex;
 flex-direction:column;align-items:center;justify-content:center;background:#14232e;color:#fff;
@@ -79,7 +79,7 @@ def deck_viewer(page, start, at):
     start()
     at(2.0)
     page.mouse.move(960, 540)
-    for _ in range(27):  # one slow scroll, from the title slide to the summary slide
+    for _ in range(18):  # one slow scroll; 720 px puts the summary slide just under the toolbar
         page.mouse.wheel(0, 40)
         page.wait_for_timeout(80)
 
@@ -146,6 +146,7 @@ def record(playwright, index, seconds, beat):
         mark = {}
 
         def start():
+            page.wait_for_timeout(500)  # a change is drawn a moment after the call making it returns
             mark["t"] = time.monotonic()
 
         def at(offset):
@@ -161,7 +162,8 @@ def record(playwright, index, seconds, beat):
 def trim(raw, offset, seconds, out):
     ffmpeg("-ss", f"{offset:.2f}", "-i", raw, "-vf",
            "fps=30,scale=1920:1080,format=yuv420p,tpad=stop_mode=clone:stop_duration=5",
-           "-t", seconds, "-an", "-c:v", "libx264", "-crf", "18", out)
+           "-frames:v", seconds * 30,  # by count: cutting by time (-t) can lose a frame
+           "-an", "-c:v", "libx264", "-crf", "18", out)
 
 
 def caption_cards(playwright, cues):
