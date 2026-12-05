@@ -32,8 +32,7 @@ setImmediate(() => {
     context.render();
     const html = main.innerHTML;
     assert(html.includes("<h1>"), `${route}: nothing rendered`);
-    // The page's security policy blocks inline styles.
-    assert(!/\bundefined\b|\bNaN\b|\[object |>null<|style="/.test(html), `${route}: bad output`);
+    assert(!/\bundefined\b|\bNaN\b|\[object |>null</.test(html), `${route}: bad output`);
   }
   console.log(`${routes.length} routes render`);
 });

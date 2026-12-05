@@ -42,7 +42,7 @@ nothing about real portfolios.
 
 ## The evaluation
 
-**The keyword rules beat the model.** 30 low site-days, labeled by hand before any model run.
+**The keyword rules scored higher than the model.** 30 low site-days, labeled by hand before any model run.
 
 | | Local model + quote check | Keyword rules |
 |---|---|---|
@@ -76,8 +76,9 @@ Full numbers and checks: [eval/RESULTS.md](eval/RESULTS.md), [eval/VALIDATION.md
 Pricing pages checked 5 December 2026. Netlify's free plan has a monthly credit allowance with a
 hard limit: if it runs out the site pauses until the next cycle, and nothing is charged.
 
-The model runs once, offline. The page reads precomputed JSON and makes no request to anything but
-its own files: no server code, no API, no key, no analytics.
+The model runs once, ahead of time. The page's own code reads precomputed JSON and requests nothing
+but its own files: no server code, no API, no key, no analytics. On the free plan Netlify adds one
+thing of its own: a "Powered by Netlify" badge script, served from the same address.
 
 ## Limits
 

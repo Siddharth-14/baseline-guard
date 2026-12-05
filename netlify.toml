@@ -1,3 +1,4 @@
 # Static files only: no build step, no functions, no environment variables.
+# web/_headers allows inline script and style only so that the badge Netlify adds on the free plan can run.
 [build]
   publish = "web"

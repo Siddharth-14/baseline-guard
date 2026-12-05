@@ -1,7 +1,7 @@
 /* A winter-morning meter room: cold ground, slate ink, and one hot column for HE9. */
 :root {
   --ground: #ebf0f3; --panel: #fff; --ink: #14232e; --muted: #4d5f6b; --rule: #cfd9df;
-  --bar: #9fb4c2; --window: #eef3f6;
+  --bar: #9fb4c2; --window: #e2ebf1;
   --he9: #e8590c; --he9-ink: #a33d02; --he9-soft: #fde3d3;
   --pjm: #1c5a96; --econ: #1b7350; --site: #7d5400; --miss: #9d1c2c;
   --display: "DIN Alternate", Bahnschrift, "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
@@ -17,7 +17,7 @@ a { color: var(--pjm); text-underline-offset: 2px; }
 .skip:focus { left: 8px; top: 8px; background: var(--panel); padding: 8px 12px; z-index: 2; }
 .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
-.top, .limits, main, footer { width: min(1200px, 100%); margin-inline: auto; padding-inline: 16px; }
+.top, .limits, main, body > footer { width: min(1200px, 100%); margin-inline: auto; padding-inline: 16px; }
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-block: 14px; }
 .brand { font: 700 24px/1 var(--display); color: var(--ink); text-decoration: none; }
 nav { display: flex; gap: 4px; }
@@ -25,7 +25,7 @@ nav a { padding: 6px 12px; border-radius: 6px; color: var(--ink); text-decoratio
 nav a[aria-current] { background: var(--ink); color: #fff; }
 .repo { margin-left: auto; font-size: 14px; }
 
-.limits p { margin: 0; padding: 10px 14px; background: var(--panel); border: 2px solid var(--ink); border-radius: 6px; font-size: 14px; }
+.limits p { max-width: none; margin: 0; padding: 10px 14px; background: var(--panel); border: 2px solid var(--ink); border-radius: 6px; font-size: 14px; }
 
 main { padding-block: 20px 40px; outline: none; }
 h1 { font: 700 clamp(28px, 4.4vw, 44px)/1.1 var(--display); margin: 14px 0 8px; max-width: 24em; text-wrap: balance; }
@@ -68,7 +68,7 @@ button.panel:hover { background: #fff8f4; }
 .wpl-new { stroke: var(--he9); stroke-width: 2.2; }
 .peak { fill: var(--ink); stroke: #fff; stroke-width: 1.2; }
 .axis { stroke: var(--ink); stroke-width: 1; }
-svg text { font: 11px var(--display); fill: var(--muted); text-anchor: middle; }
+svg text { font: 13px var(--display); fill: var(--muted); text-anchor: middle; }
 svg text.nine { fill: var(--he9-ink); font-weight: 700; }
 .span.pjm { fill: var(--pjm); }
 .span.econ { fill: var(--econ); }
@@ -82,7 +82,7 @@ svg text.nine { fill: var(--he9-ink); font-weight: 700; }
 .sw { display: inline-block; width: 18px; height: 8px; border-radius: 2px; }
 .sw.nine { width: 8px; height: 14px; background: var(--he9); }
 .sw.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); }
-.sw.dash { height: 0; border-top: 2px dashed var(--ink); }
+.sw.dash { width: 21px; height: 2px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 8px); }
 .sw.line { height: 3px; background: var(--he9); }
 .sw.pjm { background: var(--pjm); }
 .sw.econ { background: var(--econ); }
@@ -137,6 +137,7 @@ thead th { font-size: 13px; color: var(--muted); font-weight: 600; }
 .failure { margin-top: 40px; padding: 4px 18px 18px; background: var(--panel); border-radius: 6px; border-top: 6px solid var(--miss); }
 .failure h2 { margin-top: 14px; }
 .failure .what { font-size: 17px; }
+.verdicts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; max-width: none; }
 .matrices { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 10px; }
 figure { margin: 0; flex: 1 1 320px; max-width: 480px; }
 figcaption { font-weight: 600; margin-bottom: 6px; }
@@ -148,7 +149,7 @@ figcaption { font-weight: 600; margin-bottom: 6px; }
 .matrix td.diag { outline: 2px solid var(--ink); outline-offset: -3px; font-weight: 700; }
 pre { white-space: pre-wrap; font-size: 13px; background: var(--panel); padding: 12px; border-radius: 6px; }
 
-footer { padding-block: 16px 32px; border-top: 1px solid var(--rule); font-size: 13.5px; color: var(--muted); overflow-wrap: anywhere; }
+body > footer { padding-block: 16px 32px; border-top: 1px solid var(--rule); font-size: 13.5px; color: var(--muted); overflow-wrap: anywhere; }
 
 @media (max-width: 900px) {
   .ev-body { grid-template-columns: minmax(0, 1fr); }

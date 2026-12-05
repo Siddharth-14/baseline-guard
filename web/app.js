@@ -12,7 +12,7 @@ let portfolio, sites, evaluation;
 
 const main = document.getElementById("main");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const mw = (v) => v.toFixed(Math.abs(v) < 10 ? 2 : 1);
+const mw = (v) => v.toFixed(2);
 const signed = (v, digits) => (v > 0 ? "+" : v < 0 ? "−" : "") + (digits === undefined ? mw(Math.abs(v)) : Math.abs(v).toFixed(digits));
 const slug = (winter) => winter.replace("/", "-");
 const chip = (label, text) => `<span class="chip ${label}">${esc(text ?? NAMES[label])}</span>`;
@@ -61,15 +61,15 @@ function panel(d, w, max) {
   const level = (cls, v) => v === null ? "" : `<line class="${cls}" x1="0" x2="240" y1="${y(v)}" y2="${y(v)}"/>`;
   const spans = d.dispatch.map((e) => {
     const from = parseInt(e.start, 10) * 10, to = parseInt(e.end, 10) * 10;
-    return `<rect class="span ${e.type === "economic" ? "econ" : "pjm"}" x="${from}" y="${base + 17}" width="${to - from}" height="8" rx="2"/>`;
+    return `<rect class="span ${e.type === "economic" ? "econ" : "pjm"}" x="${from}" y="${base + 19}" width="${to - from}" height="8" rx="2"/>`;
   }).join("");
-  const svg = `<svg viewBox="0 0 240 153" aria-hidden="true" focusable="false">
+  const svg = `<svg viewBox="0 0 240 155" aria-hidden="true" focusable="false">
     <rect class="window" x="60" y="${top}" width="150" height="${base - top}"/>
     <rect class="slit" x="80" y="0" width="10" height="${base}"/>
     ${bars}${level("wpl-earlier", w.earlier.wpl)}${level("wpl-new", w.new.wpl)}
     <circle class="peak" cx="${(peakHe - 1) * 10 + 5}" cy="${y(peak)}" r="3.6"/>
     <line class="axis" x1="0" x2="240" y1="${base}" y2="${base}"/>
-    <text x="65" y="${base + 12}">7</text><text class="nine" x="85" y="${base + 12}">9</text><text x="205" y="${base + 12}">21</text>
+    <text x="65" y="${base + 14}">7</text><text class="nine" x="85" y="${base + 14}">9</text><text x="205" y="${base + 14}">21</text>
     ${spans}</svg>`;
   const logged = d.dispatch.map((e) => `${KIND[e.type]}, ${e.start}–${e.end} as logged`).join("; ") || "No dispatch logged";
   const notes = [];
@@ -216,8 +216,8 @@ function evalView() {
   const { model: m, rules: k, paired, failure: f, by_trap: traps } = evaluation;
   const pctOf = (a, b) => `${a} of ${b}`;
   const range = (s) => `${pctOf(s.correct, s.n)} <small>95% interval ${Math.round(100 * s.accuracy_95[0])}–${Math.round(100 * s.accuracy_95[1])}%</small>`;
-  const title = k.correct > m.correct ? `Keyword rules beat the local model: ${k.correct} of ${m.n} against ${m.correct}`
-    : m.correct > k.correct ? `The local model beat keyword rules: ${m.correct} of ${m.n} against ${k.correct}`
+  const title = k.correct > m.correct ? `Keyword rules outscored the local model: ${k.correct} of ${m.n} against ${m.correct}`
+    : m.correct > k.correct ? `The local model outscored keyword rules: ${m.correct} of ${m.n} against ${k.correct}`
     : `The local model and keyword rules tie at ${m.correct} of ${m.n}`;
   const saidSite = Object.values(m.confusion).reduce((sum, row) => sum + row.site_driven, 0);
   const wereSite = Object.values(m.confusion.site_driven).reduce((sum, n) => sum + n, 0);
@@ -238,7 +238,7 @@ function evalView() {
     </div>
 
     <section class="failure"><h2>One real failure: ${esc(f.headline.toLowerCase())}</h2>
-      <p>${esc(f.site)}, ${longDay(f.date)}. Hand label ${chip(f.truth)} Model ${chip(f.result.label)} Rules ${chip(f.rules)}</p>
+      <p class="verdicts"><span>${esc(f.site)}, ${longDay(f.date)}</span><span>Hand label ${chip(f.truth)}</span><span>Model ${chip(f.result.label)}</span><span>Rules ${chip(f.rules)}</span></p>
       <p class="what">${esc(f.what)}</p>
       <p class="reason"><b>Why the hand label says ${NAMES[f.truth]}:</b> ${esc(f.why_label)}</p>
       <div class="ev-body">
@@ -274,7 +274,7 @@ function parseRoute() {
   const winter = (s) => Object.keys(portfolio.meta.winters).find((w) => slug(w) === s) || portfolio.meta.focus;
   if (view === "eval") return { view };
   if (view === "portfolio") return { view, winter: winter(a) };
-  const known = view === "site" && sites[a];
+  const known = view === "site" && Object.hasOwn(sites, a);
   return { view: "site", site: known ? a : portfolio.meta.worst, winter: winter(known ? b : ""), day: known ? c : "" };
 }
 
