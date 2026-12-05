@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.venv/
+.uv-python/
+.claude/
+.netlify/
+video/*.mp4
+video/work/
