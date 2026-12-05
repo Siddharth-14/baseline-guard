@@ -134,5 +134,6 @@ python3.11 -m scripts.run_agent
 | `agent/` | gather, classify, verify, memo; saved raw model answers |
 | `eval/` | keyword baseline, scoring, results |
 | `web/` | the static page and its precomputed data |
-| `scripts/` | model run, web build |
-| `tests/` | `unittest` checks |
+| `scripts/` | model run, web build, demo recording |
+| `video/` | demo captions |
+| `tests/` | `unittest` checks (the page check also needs Node) |

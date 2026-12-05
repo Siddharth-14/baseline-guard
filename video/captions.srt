@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,000
+One hour changes this site's winter baseline
+
+2
+00:00:05,000 --> 00:00:12,000
+Curtailment in the measured hour lowers the baseline
+
+3
+00:00:12,000 --> 00:00:35,000
+Agent labels the cause and quotes its evidence
+
+4
+00:00:35,000 --> 00:00:50,000
+Where it gets the cause wrong
+
+5
+00:00:50,000 --> 00:00:58,000
+Baseline Guard. Synthetic data.
